@@ -85,7 +85,7 @@ def word_vector(marked: str) -> np.ndarray:
     # (sentences, tokens, 768). [0] takes our one sentence: (tokens, 768).
     layer = output.hidden_states[LAYER][0]
 
-    # Tokens inside the brackets. [CLS] and [SEP] have offsets (0, 0).
+    # Tokens inside the brackets.
     positions = [
         i
         for i, (piece_start, piece_end) in enumerate(offsets)

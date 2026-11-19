@@ -16,4 +16,6 @@ dependencies = [
     "transformers>=5.16.1",
     "sentence-transformers>=6.1.0",
     "matplotlib>=3.11.2",
+    "apertium>=0.2.4",
+    "apertium-streamparser>=5.0.2",
 ]

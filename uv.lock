@@ -12,6 +12,8 @@ name = "2026f-dight360-content"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "apertium" },
+    { name = "apertium-streamparser" },
     { name = "en-core-web-lg" },
     { name = "en-core-web-sm" },
     { name = "justhtml" },
@@ -29,6 +31,8 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
+    { name = "apertium", specifier = ">=0.2.4" },
+    { name = "apertium-streamparser", specifier = ">=5.0.2" },
     { name = "en-core-web-lg", url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.8.0/en_core_web_lg-3.8.0-py3-none-any.whl" },
     { name = "en-core-web-sm", url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl" },
     { name = "justhtml", specifier = ">=3.11.2" },
@@ -73,6 +77,27 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/a9/d2/f4d173e22df740bc37b1db102b386ba719b66e95b0f0d751f556b387e6d2/anyio-4.15.1.tar.gz", hash = "sha256:9f28306018cbd6d329e64a36d58256edff76dd996fe423bc957326e578b82a94", size = 276966, upload-time = "2026-09-05T10:42:39.44Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/12/b8/4bd346e22b28902df4d651910f5242c28d84e4a5c2435ca5c3f797ed7e2e/anyio-4.15.1-py3-none-any.whl", hash = "sha256:6152fdbbf9a77fdec97731721bebf7c4c44f7c29b424b0065826173efc7ed101", size = 132079, upload-time = "2026-09-05T10:42:37.923Z" },
+]
+
+[[package]]
+name = "apertium"
+version = "0.2.4"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "apertium-streamparser" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/25/d4/530ae0ab90ad39dda5280fd95d609bdfd1f111e44507615a66650c96eba0/apertium-0.2.4.tar.gz", hash = "sha256:d032d0cc08890214da7663fea407b98087841c3b6142dfebbd0623a30aca12a6", size = 26285, upload-time = "2024-02-19T15:01:55.548Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/e7/1f/176519db93739933a17875d18e61ec9b9a815e8b6d88b4bfb9ce82adb0a3/apertium-0.2.4-py3-none-any.whl", hash = "sha256:79dff4cc8774106be459ae56daf63fdb8a6734f1fd988776670539d9075ee5eb", size = 27140, upload-time = "2024-02-19T15:01:54.078Z" },
+]
+
+[[package]]
+name = "apertium-streamparser"
+version = "5.0.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/6e/04/c85695308d203650dc0d9f550fbdc0e6a839364b7515d77a76f2e8e19de9/apertium-streamparser-5.0.2.tar.gz", hash = "sha256:fd83d3d573d23c54b34339865cdd40cded3687311c18629d2d39c4e8ad1da597", size = 19285, upload-time = "2018-04-20T19:47:26.086Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ca/47/85027843345b1d7e4d0beca98c3c55ac8bb1b2d9069a126877b645be481c/apertium_streamparser-5.0.2-py3-none-any.whl", hash = "sha256:e14e99f9a682725b6f8c0955f86d79319d7786d2e43b1dcaa50f4151b0410771", size = 5659, upload-time = "2018-04-20T19:48:02.726Z" },
 ]
 
 [[package]]
