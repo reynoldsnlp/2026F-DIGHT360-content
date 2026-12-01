@@ -18,4 +18,5 @@ dependencies = [
     "matplotlib>=3.11.2",
     "apertium>=0.2.4",
     "apertium-streamparser>=5.0.2",
+    "plotly>=7.2.0",
 ]
